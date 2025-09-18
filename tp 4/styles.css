@@ -1,0 +1,12 @@
+
+#output div {
+    margin: 10px 0;
+}
+
+.ok {
+    color: #bccbc1;
+}
+
+.ko {
+    color: #cd0433;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet GitHub Async Checker </title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <section class="section">
+        <div class="container">
+            <h1 class="title">Projet GitHub Async Checker </h1>
+            <div class="field has-addons">
+                <div class="control">
+                    <span class="select">
+                        <select id="file-selector">
+                            <option value="data/TheBody983-starred.json">TheBody983-starred.json</option>
+                            <option value="data/Webcretaire-starred.json">Webcretaire-starred.json</option>
+                            <option value="data/romulusFR-starred.json">romulusFR-starred.json</option>
+                        </select>
+                    </span>
+                </div>
+                <div class="control">
+                    <button id="check-button" class="button is-primary">go ! </button>
+                </div>
+            </div>
+            <progress id="progress" class="progress is-large" value="0" max="1">0%</progress>
+            <p id="progress-text" class="is-size-6">Progress: 0 / 0</p>
+            <div id="output" class="box mt-4"></div>
+        </div>
+    </section>
+</body>
+</html>
